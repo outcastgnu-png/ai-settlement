@@ -11,12 +11,19 @@ can run.
 | [`FEEDBACK_FORM.md`](FEEDBACK_FORM.md) | The questions they answer |
 | [`results/`](results/README.md) | One file per tester, plus the running summary |
 
-## Returning feedback from v0.3.0
+## Which kit to run
 
-Run the v0.3.0 kit, but use the
+New testers run the [v0.6.1 release](https://github.com/outcastgnu-png/ai-settlement/releases/tag/v0.6.1),
+the current kit, starting from the
+[current `QUICKSTART.md`](https://github.com/outcastgnu-png/ai-settlement/blob/main/QUICKSTART.md).
+Testers who started on v0.3.0 or v0.3.1 can keep that kit and say which version they ran.
+
+## Returning feedback
+
+Whichever kit you ran, use the
 [current trial script](https://github.com/outcastgnu-png/ai-settlement/blob/main/docs/trial/TRIAL_SCRIPT.md)
 and [current feedback form](https://github.com/outcastgnu-png/ai-settlement/blob/main/docs/trial/FEEDBACK_FORM.md)
-for submission instructions. The release snapshot has older instructions.
+for submission instructions. A release snapshot may have older instructions.
 Email the completed form to **[outcastgnu@gmail.com](mailto:outcastgnu@gmail.com)**
 with subject **AI Settlement developer trial feedback**, after the form's
 redaction checks. Report suspected vulnerabilities separately through

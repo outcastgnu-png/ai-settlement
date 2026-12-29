@@ -7,7 +7,7 @@ Short answers and partial or unsuccessful runs are welcome; say what you could
 not complete rather than filling in a success you did not observe.
 
 Use [this current form](https://github.com/outcastgnu-png/ai-settlement/blob/main/docs/trial/FEEDBACK_FORM.md)
-even when running the v0.3.0 release, whose bundled return instructions are older.
+even when running an older release, whose bundled return instructions may be older.
 
 **Before sending**
 
