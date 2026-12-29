@@ -4,6 +4,11 @@
 
 Still testnet only.
 
+### Changed
+- `QUICKSTART.md` and the developer trial (invitation, script, form, results template) point
+  new testers at the v0.6.1 kit instead of v0.3.1. Testers already on v0.3.x can keep it and
+  say which version they ran.
+
 ### Fixed
 - Gpno finding N41 (low). The spec memo on a job's `EscrowCreate` is now read strictly, the same
   way in both SDKs (`parseSpecMemo`, `parse_spec_memo`): its `MemoFormat` must be

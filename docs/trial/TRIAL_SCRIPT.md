@@ -6,8 +6,8 @@
 > client's XRP is locked on the ledger and only released when a verifier checks the
 > delivered work. It runs on testnet only, with free test XRP, on your own machine.
 > Would you spend about 45 minutes trying it and answering 12 short questions?
-> Use the [v0.3.1 kit](https://github.com/outcastgnu-png/ai-settlement/releases/tag/v0.3.1);
-> start with its `QUICKSTART.md`. Follow the
+> Use the [v0.6.1 kit](https://github.com/outcastgnu-png/ai-settlement/releases/tag/v0.6.1);
+> start with the [current `QUICKSTART.md`](https://github.com/outcastgnu-png/ai-settlement/blob/main/QUICKSTART.md). Follow the
 > [current trial script](https://github.com/outcastgnu-png/ai-settlement/blob/main/docs/trial/TRIAL_SCRIPT.md)
 > and use the [current feedback form](https://github.com/outcastgnu-png/ai-settlement/blob/main/docs/trial/FEEDBACK_FORM.md),
 > even if your downloaded release has older return instructions.
@@ -43,7 +43,7 @@
    { "type": "json-schema",  "schema": { "type": "object", "required": ["answer"] } }
    { "type": "max-latency",  "maxMs": 60000 }
    ```
-   With a 0.6.0 or later kit you can instead write a signed job spec (see
+   You can instead write a signed job spec (see
    "Phase 6" in `xrpl-escrow/README.md`): you write the criteria as the client,
    both wallets sign the spec, and two more checks are there for "delivered a
    file" criteria:
@@ -75,9 +75,9 @@
 
 - Before sending: check the quickstart still works from a fresh clone of the release on
   Windows, and send the invitation above with its explicit email destination and
-  links to the current trial script and feedback form. Testers who started on the
-  v0.3.0 snapshot can keep it; its return instructions are older, and these links
-  supplement them.
+  links to the current trial script and feedback form. Testers who started on an
+  older release (v0.3.0 or v0.3.1) can keep it; its return instructions are older,
+  and these links supplement them. Ask them to say which version they ran.
 - Answer questions within a day, and note every question in the tester's results
   file. A question is a sign the docs need fixing.
 - Before publishing results: agree a public handle or alias with the tester.
